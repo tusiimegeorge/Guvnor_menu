@@ -548,6 +548,8 @@ export default function MenuPage() {
     { name: "Potatoes Wedges", description: "", price: "UGX 10,000" },
     { name: "Sausages (3pcs)", description: "", price: "UGX 10,000" },
     { name: "Popcorn", description: "", price: "UGX 5,000" },
+    { name: "Chapati", description: "", price: "UGX 5,000" },
+    { name: "Samosas (3pcs)", description: "", price: "UGX 10,000" },
   ]
 
   // SHISHA MENU DATA
