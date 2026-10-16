@@ -140,6 +140,7 @@ export default function MenuPage() {
     { name: "Chivas Regal 18yrs", bottlePrice: "UGX 1,400,000" },
     { name: "Black & White Whisky", bottlePrice: "UGX 150,000" },
     { name: "Jim Beam", bottlePrice: "UGX 260,000", totPrice: "UGX 7,000" },
+    { name: "Ballentines", bottlePrice: "UGX 200,000", totPrice: "UGX 6,000" },
   ]
 
   const bourbons = [
