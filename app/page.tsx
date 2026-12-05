@@ -168,6 +168,7 @@ export default function MenuPage() {
     { name: "Glenfiddich 15yrs", bottlePrice: "UGX 900,000" },
     { name: "Glenfiddich 18yrs", bottlePrice: "UGX 1,500,000" },
     { name: "Macallan 12yrs", bottlePrice: "UGX 650,000" },
+    { name: "Macallan 12yrs Triple Cask Matured", bottlePrice: "UGX 2,000,000" },
     { name: "Macallan 15yrs", bottlePrice: "UGX 1,600,000" },
     { name: "Macallan 18yrs", bottlePrice: "UGX 2,500,000" },
     { name: "Macallan Quest", bottlePrice: "UGX 850,000" },
@@ -194,6 +195,7 @@ export default function MenuPage() {
     { name: "Shiraz", bottlePrice: "UGX 140,000" },
     { name: "Merlot", bottlePrice: "UGX 140,000" },
     { name: "KWV Wines", bottlePrice: "UGX 150,000" },
+    { name: "Pierre Marcel", bottlePrice: "UGX 140,000" },
   ]
 
   const portWine = [
@@ -216,7 +218,7 @@ export default function MenuPage() {
 
   const sparklingBubbly = [
     { name: "Belaire Phantom", bottlePrice: "UGX 500,000" },
-    { name: "Belaire Regular", bottlePrice: "UGX 500,000" },
+    { name: "Belaire Regular", bottlePrice: "UGX 450,000" },
     { name: "Jece Roloux", bottlePrice: "UGX 150,000" },
     { name: "Frangolino", bottlePrice: "UGX 160,000" },
     { name: "JP Chenet", bottlePrice: "UGX 180,000" },
